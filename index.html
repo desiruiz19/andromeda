@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Andrómeda · Básicos fuera de este mundo</title>
-<meta name="description" content="Catálogo Andrómeda: modelo Stella en seis colores. Envíos por MRW. Pedidos por WhatsApp.">
+<meta name="description" content="Catálogo Andrómeda: modelos Stella y Nova en tallas XS a XL. Envíos por MRW. Pedidos por WhatsApp.">
 <meta property="og:title" content="Andrómeda · Básicos fuera de este mundo">
-<meta property="og:description" content="Modelo Stella, el básico de cada día, en seis colores. Pedidos por WhatsApp.">
+<meta property="og:description" content="Modelos Stella y Nova, tallas XS a XL. Pedidos por WhatsApp.">
 <meta property="og:image" content="img/body-negro.png">
 <link rel="icon" type="image/png" href="img/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -44,14 +44,14 @@ nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between
 .band{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:10px 32px;padding:20px 24px;background:#F2F2F2;font-family:'Syne',sans-serif;font-weight:500;font-size:11px;letter-spacing:.3em;text-transform:uppercase;text-align:center}
 section{padding:clamp(72px,10vw,144px) clamp(20px,4vw,56px)}
 .wrap{max-width:1240px;margin:0 auto}
-.stella{display:flex;flex-wrap:wrap;align-items:center;gap:64px 88px}
-.stella-photo{flex:1 1 440px;max-width:600px;min-width:0}
+.product{display:flex;flex-wrap:wrap;align-items:center;gap:64px 88px}
+.product-photo{flex:1 1 440px;max-width:600px;min-width:0}
 .frame{position:relative;width:100%;padding-top:122%;background:#EEE;border-radius:28px;overflow:hidden}
 .frame>img.main{position:absolute;inset:6%;width:88%;height:88%;object-fit:contain}
 .frame .tl{position:absolute;left:28px;top:26px;color:#5C5C5C}
 .frame .bl{position:absolute;left:28px;bottom:26px;font-family:'Syne',sans-serif;font-weight:700;font-size:12px;letter-spacing:.22em;text-transform:uppercase}
 .frame .br{position:absolute;right:26px;bottom:22px;width:34px;filter:invert(1);opacity:.7}
-.stella-info{flex:1 1 340px;min-width:0;display:flex;flex-direction:column}
+.product-info{flex:1 1 340px;min-width:0;display:flex;flex-direction:column}
 .model{font-family:'Italiana',serif;font-size:clamp(44px,5vw,68px);line-height:1}
 .model-name{display:flex;align-items:center;gap:14px;margin-top:4px}
 .model-name h2{margin:0;font-family:'Syne',sans-serif;font-weight:800;font-size:clamp(40px,5vw,64px);line-height:1.05;letter-spacing:.01em}
@@ -59,30 +59,34 @@ section{padding:clamp(72px,10vw,144px) clamp(20px,4vw,56px)}
 hr{height:1px;border:0;background:#E2E2E2;margin:36px 0}
 .row{display:flex;flex-wrap:wrap;gap:28px 56px}
 .price{font-family:'Syne',sans-serif;font-weight:700;font-size:44px;line-height:1}
-.sizes{display:flex;gap:10px}
-.size{display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border:1.5px solid #0B0B0B;border-radius:50%;font-family:'Syne',sans-serif;font-weight:700;font-size:16px}
+.price.small{font-size:24px;line-height:1.5;letter-spacing:.04em}
+.sizes{display:flex;flex-wrap:wrap;gap:10px}
+.size{display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border:1.5px solid #0B0B0B;border-radius:50%;font-family:'Syne',sans-serif;font-weight:700;font-size:14px}
 .swatches{display:flex;flex-wrap:wrap;gap:6px}
 .swatch{width:44px;height:44px;padding:0;border:0;background:transparent;cursor:pointer;display:inline-flex;align-items:center;justify-content:center}
 .swatch span{display:block;width:32px;height:32px;border-radius:50%;box-shadow:inset 0 0 0 1px rgba(0,0,0,.2);transition:box-shadow .2s}
 .swatch[aria-pressed="true"] span{box-shadow:0 0 0 3px #fff,0 0 0 4.5px #0B0B0B}
 .swatch:focus-visible{outline:2px solid #0B0B0B;outline-offset:2px;border-radius:50%}
+.product-nova{background:#F4F4F4}
+.product-nova .frame{background:#E6E6E6}
+.product-nova .swatch[aria-pressed="true"] span{box-shadow:0 0 0 3px #F4F4F4,0 0 0 4.5px #0B0B0B}
+@media (min-width:1000px){.product-nova .product-photo{order:2}}
 .colors{background:#0B0B0B;color:#fff}
 .colors .wrap{max-width:1320px}
 .colors-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px 32px;margin-bottom:56px}
 .colors-head h2{margin:0;font-family:'Italiana',serif;font-weight:400;font-size:clamp(48px,6vw,88px);line-height:1}
 .colors-head .eyebrow{color:#A3A3A3}
-.grid{display:flex;flex-wrap:wrap;gap:40px 16px}
-.card{flex:1 1 180px;min-width:0}
+.group{margin-top:64px}
+.group:first-of-type{margin-top:0}
+.group-title{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 18px;margin:0 0 24px;font-family:'Syne',sans-serif;font-weight:800;font-size:22px;letter-spacing:.14em;text-transform:uppercase}
+.group-title span{font-weight:500;font-size:11px;letter-spacing:.28em;color:#A3A3A3}
+.grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:40px 16px}
 .card .ph{position:relative;width:100%;padding-top:136%;background:#F0F0F0;border-radius:24px;overflow:hidden}
 .card .ph img{position:absolute;inset:7%;width:86%;height:86%;object-fit:contain}
 .card .cap{display:flex;align-items:center;gap:10px;margin-top:16px;font-family:'Syne',sans-serif;font-weight:700;font-size:12px;letter-spacing:.22em;text-transform:uppercase}
 .card .dot{display:block;width:12px;height:12px;border-radius:50%;box-shadow:0 0 0 1px rgba(255,255,255,.35)}
-.nova{background:#EFEFEF}
-.nova-head{display:flex;flex-wrap:wrap;align-items:flex-start;justify-content:space-between;gap:32px}
-.soon{margin-top:clamp(48px,7vw,96px);font-family:'Italiana',serif;font-weight:400;font-size:clamp(44px,10.5vw,160px);line-height:.98;letter-spacing:.01em}
-.soon .outline{-webkit-text-stroke:1.5px #0B0B0B;color:transparent}
-.nova p{margin:40px 0 0;font-weight:300;font-size:19px;line-height:1.5;color:#4A4A4A}
-.nova p a{font-weight:500}
+@media (max-width:1000px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:560px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 12px}.card .cap{font-size:11px;letter-spacing:.16em}}
 .contact{display:flex;flex-wrap:wrap;align-items:stretch;gap:32px}
 .contact-iso{flex:1 1 300px;min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;padding:24px 0}
 .contact-iso img{width:min(100%,300px);height:auto;filter:invert(1)}
@@ -106,8 +110,8 @@ footer div{font-weight:300;font-size:13px;letter-spacing:.24em;text-transform:up
   <a class="nav-logo" href="#inicio" aria-label="Andrómeda, inicio"><img src="img/logo-andromeda.png" alt="Andrómeda"></a>
   <div class="nav-links">
     <a href="#stella">Stella</a>
-    <a href="#colores">Colores</a>
     <a href="#nova">Nova</a>
+    <a href="#colores">Colores</a>
     <a href="#contacto">Contacto</a>
   </div>
 </nav>
@@ -119,7 +123,7 @@ footer div{font-weight:300;font-size:13px;letter-spacing:.24em;text-transform:up
       Colección básicos
     </div>
     <h1>Básicos fuera de este mundo</h1>
-    <p>Modelo Stella, el básico de cada día, disponible en seis colores.</p>
+    <p>Modelos Stella y Nova, disponibles en tallas de XS a XL.</p>
     <div class="hero-actions">
       <a class="btn btn-white" href="#colores">Ver colores</a>
       <a class="btn btn-line" href="https://wa.me/584248593458" target="_blank" rel="noopener">Pedir por WhatsApp</a>
@@ -144,17 +148,19 @@ footer div{font-weight:300;font-size:13px;letter-spacing:.24em;text-transform:up
 </div>
 
 <main>
-<section id="stella">
-  <div class="wrap stella">
-    <div class="stella-photo">
+
+<!-- STELLA -->
+<section id="stella" data-product="stella">
+  <div class="wrap product">
+    <div class="product-photo">
       <div class="frame">
-        <img class="main" id="selImg" src="img/body-negro.png" alt="Body Stella Negro">
+        <img class="main p-img" src="img/body-negro.png" alt="Body Stella Negro">
         <div class="eyebrow tl">01 / Stella</div>
-        <div class="bl" id="selLabel">Negro</div>
+        <div class="bl p-label">Negro</div>
         <img class="br" src="img/isotipo-andromeda.png" alt="" aria-hidden="true">
       </div>
     </div>
-    <div class="stella-info">
+    <div class="product-info">
       <div class="model">modelo</div>
       <div class="model-name">
         <h2>STELLA</h2>
@@ -169,47 +175,75 @@ footer div{font-weight:300;font-size:13px;letter-spacing:.24em;text-transform:up
         </div>
         <div>
           <div class="eyebrow" style="margin-bottom:12px">Tallas</div>
-          <div class="sizes"><span class="size">S</span><span class="size">M</span><span class="size">L</span></div>
+          <div class="sizes p-sizes"></div>
         </div>
       </div>
       <div style="margin-top:36px">
-        <div class="eyebrow" style="margin-bottom:14px">Color · <span id="selName">Negro</span></div>
-        <div class="swatches" id="swatches"></div>
+        <div class="eyebrow" style="margin-bottom:14px">Color · <span class="p-name">Negro</span></div>
+        <div class="swatches p-swatches"></div>
       </div>
-      <a class="btn btn-black" id="orderBtn" style="margin-top:40px;align-self:flex-start" href="#" target="_blank" rel="noopener">Pedir Stella</a>
+      <a class="btn btn-black p-order" style="margin-top:40px;align-self:flex-start" href="#" target="_blank" rel="noopener">Pedir Stella</a>
     </div>
   </div>
 </section>
 
+<!-- NOVA -->
+<section id="nova" data-product="nova" class="product-nova">
+  <div class="wrap product">
+    <div class="product-photo">
+      <div class="frame">
+        <img class="main p-img" src="img/nova-negro.png" alt="Body Nova Negro">
+        <div class="eyebrow tl">02 / Nova</div>
+        <div class="bl p-label">Negro</div>
+        <img class="br" src="img/isotipo-andromeda.png" alt="" aria-hidden="true">
+      </div>
+    </div>
+    <div class="product-info">
+      <div class="model">modelo</div>
+      <div class="model-name">
+        <h2>NOVA</h2>
+        <svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C12.9 7.3 16.7 11.1 24 12C16.7 12.9 12.9 16.7 12 24C11.1 16.7 7.3 12.9 0 12C7.3 11.1 11.1 7.3 12 0Z" fill="currentColor"/></svg>
+      </div>
+      <p class="tagline">Manga larga</p>
+      <hr style="background:#DADADA">
+      <div class="row">
+        <div>
+          <div class="eyebrow" style="margin-bottom:10px">Precio</div>
+          <div class="price">$22</div>
+        </div>
+        <div>
+          <div class="eyebrow" style="margin-bottom:12px">Tallas</div>
+          <div class="sizes p-sizes"></div>
+        </div>
+      </div>
+      <div style="margin-top:36px">
+        <div class="eyebrow" style="margin-bottom:14px">Color · <span class="p-name">Negro</span></div>
+        <div class="swatches p-swatches"></div>
+      </div>
+      <a class="btn btn-black p-order" style="margin-top:40px;align-self:flex-start" href="#" target="_blank" rel="noopener">Pedir Nova</a>
+    </div>
+  </div>
+</section>
+
+<!-- COLORES -->
 <section id="colores" class="colors">
   <div class="wrap">
     <div class="colors-head">
       <h2>Colores disponibles</h2>
-      <div class="eyebrow">06 colores · modelo Stella</div>
+      <div class="eyebrow">2 modelos · tallas XS a XL</div>
     </div>
-    <div class="grid" id="grid"></div>
+    <div class="group">
+      <h3 class="group-title">Stella <span>06 colores</span></h3>
+      <div class="grid" id="grid-stella"></div>
+    </div>
+    <div class="group">
+      <h3 class="group-title">Nova <span>06 colores</span></h3>
+      <div class="grid" id="grid-nova"></div>
+    </div>
   </div>
 </section>
 
-<section id="nova" class="nova">
-  <div class="wrap">
-    <div class="nova-head">
-      <div>
-        <div class="model">modelo</div>
-        <div class="model-name">
-          <h2>NOVA</h2>
-          <svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C12.9 7.3 16.7 11.1 24 12C16.7 12.9 12.9 16.7 12 24C11.1 16.7 7.3 12.9 0 12C7.3 11.1 11.1 7.3 12 0Z" fill="currentColor"/></svg>
-        </div>
-      </div>
-      <svg width="84" height="84" viewBox="0 0 84 84" aria-hidden="true">
-        <circle cx="42" cy="10" r="6" fill="#2B2B2B"/><circle cx="64.6" cy="19.4" r="5.6" fill="#4A4A4A"/><circle cx="74" cy="42" r="5.2" fill="#6B6B6B"/><circle cx="64.6" cy="64.6" r="4.8" fill="#8C8C8C"/><circle cx="42" cy="74" r="4.4" fill="#ABABAB"/><circle cx="19.4" cy="64.6" r="4" fill="#C2C2C2"/><circle cx="10" cy="42" r="3.6" fill="#D2D2D2"/><circle cx="19.4" cy="19.4" r="3.2" fill="#DEDEDE"/>
-      </svg>
-    </div>
-    <div class="soon"><div>Próximamente</div><div class="outline">en stock</div></div>
-    <p>Mantente atenta en <a href="https://www.instagram.com/andromeda_vzla" target="_blank" rel="noopener">@andromeda_vzla</a></p>
-  </div>
-</section>
-
+<!-- CONTACTO -->
 <section id="contacto">
   <div class="wrap contact">
     <div class="contact-iso">
@@ -247,50 +281,81 @@ footer div{font-weight:300;font-size:13px;letter-spacing:.24em;text-transform:up
 
 <script>
 (function () {
-  var colors = [
-    { id: 'chocolate', name: 'Chocolate', hex: '#4B2A27', img: 'img/body-chocolate.png' },
-    { id: 'vinotinto', name: 'Vinotinto', hex: '#7B1428', img: 'img/body-vinotinto.png' },
-    { id: 'blanco', name: 'Blanco', hex: '#FFFFFF', img: 'img/body-blanco.png' },
-    { id: 'mantequilla', name: 'Mantequilla', hex: '#F2EAB6', img: 'img/body-mantequilla.png' },
-    { id: 'azul', name: 'Azul', hex: '#16709C', img: 'img/body-azul.png' },
-    { id: 'negro', name: 'Negro', hex: '#0B0B0B', img: 'img/body-negro.png' }
-  ];
   var WA = 'https://wa.me/584248593458';
-  var sw = document.getElementById('swatches');
-  var grid = document.getElementById('grid');
+  var SIZES = ['XS', 'S', 'M', 'L', 'XL'];
+  var PRODUCTS = {
+    stella: {
+      name: 'Stella',
+      colors: [
+        { id: 'chocolate', name: 'Chocolate', hex: '#4B2A27', img: 'img/body-chocolate.png' },
+        { id: 'vinotinto', name: 'Vinotinto', hex: '#7B1428', img: 'img/body-vinotinto.png' },
+        { id: 'blanco', name: 'Blanco', hex: '#FFFFFF', img: 'img/body-blanco.png' },
+        { id: 'mantequilla', name: 'Mantequilla', hex: '#F2EAB6', img: 'img/body-mantequilla.png' },
+        { id: 'azul', name: 'Azul', hex: '#16709C', img: 'img/body-azul.png' },
+        { id: 'negro', name: 'Negro', hex: '#0B0B0B', img: 'img/body-negro.png' }
+      ]
+    },
+    nova: {
+      name: 'Nova',
+      colors: [
+        { id: 'chocolate', name: 'Chocolate', hex: '#4B2A27', img: 'img/nova-chocolate.png' },
+        { id: 'vinotinto', name: 'Vinotinto', hex: '#7B1428', img: 'img/nova-vinotinto.png' },
+        { id: 'blanco', name: 'Blanco', hex: '#FFFFFF', img: 'img/nova-blanco.png' },
+        { id: 'mantequilla', name: 'Mantequilla', hex: '#F2EAB6', img: 'img/nova-mantequilla.png' },
+        { id: 'azul', name: 'Azul', hex: '#16709C', img: 'img/nova-azul.png' },
+        { id: 'negro', name: 'Negro', hex: '#0B0B0B', img: 'img/nova-negro.png' }
+      ]
+    }
+  };
 
-  colors.forEach(function (c) {
-    var b = document.createElement('button');
-    b.type = 'button';
-    b.className = 'swatch';
-    b.setAttribute('aria-label', 'Color ' + c.name);
-    b.setAttribute('aria-pressed', 'false');
-    b.dataset.id = c.id;
-    b.innerHTML = '<span style="background:' + c.hex + '"></span>';
-    b.addEventListener('click', function () { select(c.id); });
-    sw.appendChild(b);
+  Object.keys(PRODUCTS).forEach(function (key) {
+    var P = PRODUCTS[key];
+    var sec = document.querySelector('[data-product="' + key + '"]');
+    var sw = sec.querySelector('.p-swatches');
+    var sizes = sec.querySelector('.p-sizes');
+    var grid = document.getElementById('grid-' + key);
 
-    var d = document.createElement('div');
-    d.className = 'card';
-    d.innerHTML = '<div class="ph"><img src="' + c.img + '" alt="Body Stella ' + c.name + '" loading="lazy"></div>' +
-      '<div class="cap"><span class="dot" style="background:' + c.hex + '"></span>' + c.name + '</div>';
-    grid.appendChild(d);
-  });
-
-  function select(id) {
-    var c = colors.filter(function (x) { return x.id === id; })[0];
-    document.getElementById('selImg').src = c.img;
-    document.getElementById('selImg').alt = 'Body Stella ' + c.name;
-    document.getElementById('selLabel').textContent = c.name;
-    document.getElementById('selName').textContent = c.name;
-    var btn = document.getElementById('orderBtn');
-    btn.textContent = 'Pedir Stella · ' + c.name;
-    btn.href = WA + '?text=' + encodeURIComponent('Hola Andrómeda, quiero el modelo Stella en color ' + c.name.toLowerCase());
-    Array.prototype.forEach.call(sw.children, function (el) {
-      el.setAttribute('aria-pressed', el.dataset.id === id ? 'true' : 'false');
+    SIZES.forEach(function (s) {
+      var el = document.createElement('span');
+      el.className = 'size';
+      el.textContent = s;
+      sizes.appendChild(el);
     });
-  }
-  select('negro');
+
+    P.colors.forEach(function (c) {
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'swatch';
+      b.setAttribute('aria-label', 'Color ' + c.name);
+      b.setAttribute('aria-pressed', 'false');
+      b.dataset.id = c.id;
+      b.innerHTML = '<span style="background:' + c.hex + '"></span>';
+      b.addEventListener('click', function () { select(c.id); });
+      sw.appendChild(b);
+
+      var d = document.createElement('div');
+      d.className = 'card';
+      d.innerHTML = '<div class="ph"><img src="' + c.img + '" alt="Body ' + P.name + ' ' + c.name + '" loading="lazy"></div>' +
+        '<div class="cap"><span class="dot" style="background:' + c.hex + '"></span>' + c.name + '</div>';
+      grid.appendChild(d);
+    });
+
+    function select(id) {
+      var c = P.colors.filter(function (x) { return x.id === id; })[0];
+      var img = sec.querySelector('.p-img');
+      img.src = c.img;
+      img.alt = 'Body ' + P.name + ' ' + c.name;
+      sec.querySelector('.p-label').textContent = c.name;
+      sec.querySelector('.p-name').textContent = c.name;
+      var btn = sec.querySelector('.p-order');
+      btn.textContent = 'Pedir ' + P.name + ' · ' + c.name;
+      btn.href = WA + '?text=' + encodeURIComponent('Hola Andrómeda, quiero el modelo ' + P.name + ' en color ' + c.name.toLowerCase());
+      Array.prototype.forEach.call(sw.children, function (el) {
+        el.setAttribute('aria-pressed', el.dataset.id === id ? 'true' : 'false');
+      });
+    }
+    select('negro');
+  });
 })();
 </script>
 </body>
